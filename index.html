@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Music Player</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- <style>
+
+/* Part 2 CSS will go here */
+
+</style> -->
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<h2>🎵 My Playlist</h2>
+
+<input
+type="text"
+id="search"
+placeholder="Search Song">
+
+<ul id="playlist">
+
+<li class="active">
+
+<img src="images/cover1.jpg">
+
+<div>
+
+<h4>Song One</h4>
+
+<p>Artist One</p>
+
+</div>
+
+</li>
+
+<li>
+
+<img src="images/cover2.jpg">
+
+<div>
+
+<h4>Song Two</h4>
+
+<p>Artist Two</p>
+
+</div>
+
+</li>
+
+<li>
+
+<img src="images/cover3.jpg">
+
+<div>
+
+<h4>Song Three</h4>
+
+<p>Artist Three</p>
+
+</div>
+
+</li>
+<li>
+
+<img src="images/cover3.jpg">
+
+<div>
+
+<h4>Song Three</h4>
+
+<p>Artist Three</p>
+
+</div>
+
+</li>
+
+<li>
+
+<img src="images/cover3.jpg">
+
+<div>
+
+<h4>Song Three</h4>
+
+<p>Artist Three</p>
+
+</div>
+
+</li>
+</ul>
+</div>
+
+<!-- Player -->
+
+ <div class="player">
+    <h1 class="titl" >Enjoy Music</h1>
+
+ <div class="speed-box">
+
+  <label>Playback Speed</label>
+
+  <select id="speed">
+
+ <option value="0.5">0.5x</option>
+ <option value="0.75">0.75x</option>
+ <option value="1" selected>1x</option>
+ <option value="1.25">1.25x</option>
+ <option value="1.5">1.5x</option>
+ <option value="2">2x</option>
+
+ </select>
+
+ </div>
+
+ <!-- Lyrics -->
+
+ <div class="lyrics">
+
+ <h3>Lyrics</h3>
+
+ <p id="lyricsText">
+
+ No lyrics available.
+
+ </p>
+
+ </div>
+
+ <!-- Mini Player -->
+
+ <div class="mini-player">
+
+<img id="miniCover" src="images/cover1.jpg">
+
+<div>
+
+<h4 id="miniTitle">
+
+Song One
+
+</h4>
+
+<p id="miniArtist">
+
+Artist One
+
+</p>
+
+</div>
+
+</div>
+
+<img
+id="cover"
+src="images/cover1.jpg"
+class="cover">
+
+<h2 id="title">
+Song One
+</h2>
+
+<h4 id="artist">
+Artist One
+</h4>
+
+<div class="visualizer">
+
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+<div class="progress-container">
+
+<div id="progress"></div>
+
+</div>
+
+<div class="time">
+
+<span id="current">0:00</span>
+
+<span id="duration">0:00</span>
+
+</div>
+
+<div class="controls">
+
+<button id="shuffle">
+
+<i class="fas fa-random"></i>
+
+</button>
+
+<button id="prev">
+
+<i class="fas fa-backward"></i>
+
+</button>
+
+<button id="play">
+
+<i class="fas fa-play"></i>
+
+</button>
+
+<button id="next">
+
+<i class="fas fa-forward"></i>
+
+</button>
+
+<button id="repeat">
+
+<i class="fas fa-redo"></i>
+
+</button>
+
+</div>
+
+<input class="inp"
+type="range"
+id="volume"
+min="0"
+max="1"
+step="0.01"
+value="1">
+
+<div class="buttons">
+
+<button id="favorite">
+❤️ Favorite
+</button>
+
+<button id="theme">
+🌙 Theme
+</button>
+
+<a id="download" download>
+
+<button>
+⬇ Download
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<audio id="audio"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
