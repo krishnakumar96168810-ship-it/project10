@@ -7,21 +7,21 @@ const songs = [
 {
 title:"Song One",
 artist:"Artist One",
-src:"/Users/krishnakumar/Downloads/Jain – Makeba - Makeba (1).mp3",
+src:"Jain – Makeba - Makeba (1).mp3",
 cover:"maak.jpeg"
 },
 
 {
 title:"Song Two",
 artist:"Artist Two",
-src:"/Users/krishnakumar/Downloads/Jain – Makeba - Makeba (1).mp3",
+src:"Jain – Makeba - Makeba (1).mp3",
 cover:"maak.jpeg"
 },
 
 {
 title:"Song Three",
 artist:"Artist Three",
-src:"/Users/krishnakumar/Downloads/Jain – Makeba - Makeba (1).mp3",
+src:"Jain – Makeba - Makeba (1).mp3",
 cover:"maak.jpeg"
 },
 ];
